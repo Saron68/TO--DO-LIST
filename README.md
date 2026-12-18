@@ -10,13 +10,6 @@ A simple Todo List application built with Flutter and Dart.
 - Delete from the list with an Undo option.
 - Empty-state message with an add button.
 
-## Run the project
-1. Open this folder in VS Code.
-2. Run `flutter pub get`.
-3. Run `flutter run -d chrome`.
-
 ## AI Usage
-ChatGPT was used as a learning assistant to explain Flutter and Dart concepts, help organize the initial code, and support debugging. The code should be reviewed, tested and understood by the student. AI assistance supports learning and does not replace understanding of the implementation.
+AI assistance was used to help create the initial project structure, explain Flutter concepts, and troubleshoot implementation issues.AI assistance is justified as a learning aid
 
-## Note
-This beginner version stores todos in memory. Tasks reset when the app is restarted.
